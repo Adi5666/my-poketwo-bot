@@ -157,7 +157,7 @@ async function Login(token, Client, guildId) {
            const spamChannels = guild.channels.cache.filter(
               (channel) =>
                 channel.type === "GUILD_TEXT" &&
-                channel.name.includes("spam-1") &&
+                channel.name.includes("spam") &&
                 channel
                   .permissionsFor(guild.members.me)
                   .has([

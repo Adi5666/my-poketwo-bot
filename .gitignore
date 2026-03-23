@@ -1,0 +1,13 @@
+/node_modules
+!package.json
+
+*.json
+*.txt
+*.replit
+*.nix
+tokens.txt
+config.json
+node_modules/
+tokens.txt
+config.json
+node_modules/
